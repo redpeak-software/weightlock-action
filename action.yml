@@ -1,0 +1,36 @@
+name: WeightLock Model Integrity
+description: Verify a local model directory against a trusted SHA-256 lockfile offline.
+branding:
+  icon: shield
+  color: blue
+inputs:
+  model-dir:
+    description: Directory containing the local model artifacts
+    required: true
+  lockfile:
+    description: Path to the trusted WeightLock manifest
+    required: false
+    default: weightlock.json
+  airgap-audit:
+    description: Check JSON configs for remote code and unpinned HTTP(S) URLs
+    required: false
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - name: Verify model integrity
+      shell: bash
+      env:
+        MODEL_DIR: ${{ inputs.model-dir }}
+        LOCKFILE: ${{ inputs.lockfile }}
+        AIRGAP: ${{ inputs.airgap-audit }}
+      run: |
+        set -euo pipefail
+        flags=()
+        case "$AIRGAP" in
+          true) flags+=(--airgap-audit) ;;
+          false) ;;
+          *) echo "airgap-audit must be true or false" >&2; exit 1 ;;
+        esac
+        python3 -I "$GITHUB_ACTION_PATH/weightlock.py" verify \
+          --lockfile="$LOCKFILE" "${flags[@]}" -- "$MODEL_DIR"
