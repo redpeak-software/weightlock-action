@@ -1,5 +1,7 @@
 # WeightLock
 
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-WeightLock%20Model%20Integrity-blue?logo=github)](https://github.com/marketplace/actions/weightlock-model-integrity)
+
 **Can you still verify the model you shipped if its upstream disappears?**
 
 Record a local model directory once. At each handoff, compare every file against
@@ -104,7 +106,7 @@ model code, decodes weights, contacts a mirror or checks a publisher signature.
 
 ## GitHub Action
 
-Use `redpeak-software/weightlock-action@v1` (or vendor this directory in
+Install from [GitHub Marketplace](https://github.com/marketplace/actions/weightlock-model-integrity) using `redpeak-software/weightlock-action@v1` (or vendor this directory in
 `.github/actions/weightlock/` in a trusted checkout). Run this step **after**
 staging the local model and approved lockfile on a runner with Bash and
 Python 3.10+. Keep the workflow, action and lockfile protected from changes by
