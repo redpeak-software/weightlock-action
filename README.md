@@ -154,12 +154,21 @@ Auditing agent skills or MCP servers alongside your model artifacts?
   - [tracekeel-action](https://github.com/redpeak-software/tracekeel-action) — Forensic flight recorder and CI gate for AI coding-agent transcripts
   - [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action)) — Live GitHub Marketplace Action for Snowflake & BigQuery SQL/dbt cost checks
 - **Agent Skills CLI:** `npx skills add redpeak-software/skills`
+- **IDE Extensions (Open VSX):** [CanaryCell MCP & Skill Security Linter](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter) · [QueryTroll SQL Cost Linter](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter)
+- **Paid Offline Developer & Ops Tools (itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`9` instant-download tools, `$15–$39`)
 - **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
-## Team review
+## Live Paid Tools & Team Options
 
-For teams managing multiple approvals, see the proposed
-[Red Peak Compliance Pack](TIERS.md) at $49–$199/month. Checkout is closed.
-Offline verification and receipts stay free.
+Offline verification and receipts stay free under MIT. Direct studio SaaS subscriptions (see [TIERS.md](TIERS.md)) remain closed, while live paid tools are available today:
 
-[MIT license](LICENSE) · © 2026 WeightLock
+- **Hosted MCP & Skill Security Audits ($0.10/audit on Apify Store):** [apify.com/redpeaksoftware/redpeak-mcp-security-auditor](https://apify.com/redpeaksoftware/redpeak-mcp-security-auditor)
+- **9 Offline Developer & Ops Tools ($15–$39 one-time on itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/)
+
+## License, Non-Affiliation & AS-IS Disclaimer
+
+[MIT License](LICENSE) · © 2026 Red Peak Software LLC (Wyoming, USA).
+
+**Independent Publisher & Non-Affiliation:** WeightLock is independent software published by Red Peak Software LLC and is not affiliated with, endorsed by, or sponsored by Hugging Face, GitHub, Inc., Apify Technologies s.r.o., or itch.io.
+
+**AS-IS Notice:** Integrity digests and lockfile receipts are provided **AS IS** without warranty of any kind. Support: `support@redpeaksoftware.com`.
