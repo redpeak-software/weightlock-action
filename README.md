@@ -139,6 +139,21 @@ The v1 content root stays stable across directory moves and clock changes.
 From the project root, run `python3 -m pytest -q` with pytest installed for
 development. Tests use generated local fixtures.
 
+## Hosted API / Paid MCP Tool (Pay-Per-Audit)
+
+Auditing agent skills or MCP servers alongside your model artifacts?
+
+- **[MCP Security Auditor on Apify Store](https://apify.com/redpeaksoftware/redpeak-mcp-security-auditor)** — `$0.10/audit` pay-per-audit hosted REST API and MCP tool.
+
+## Related Tools & Skills
+
+- **Red Peak Open-Source Actions Suite:**
+  - [canarycell-action](https://github.com/redpeak-software/canarycell-action) — Pre-install security gate for `SKILL.md` files and MCP servers
+  - [tracekeel-action](https://github.com/redpeak-software/tracekeel-action) — Forensic flight recorder and CI gate for AI coding-agent transcripts
+  - [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action)) — Live GitHub Marketplace Action for Snowflake & BigQuery SQL/dbt cost checks
+- **Agent Skills CLI:** `npx skills add redpeak-software/skills`
+- **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
+
 ## Team review
 
 For teams managing multiple approvals, see the proposed
