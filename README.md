@@ -1,6 +1,9 @@
 # WeightLock
 
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-WeightLock%20Model%20Integrity-blue?logo=github)](https://github.com/marketplace/actions/weightlock-model-integrity)
+[![WeightLock Go v1.0.0](https://img.shields.io/badge/WeightLock%20Go-v1.0.0%20%28604%20MB%2Fs%29-00ADD8?logo=go)](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0)
+
+> **NEW — Need disk-speed model security scanning?** Try **[`weightlock-go` v1.0.0](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0)** — our pure-Go **604 MB/s** static binary scanner for `.safetensors`, `.gguf`, and PyTorch pickle RCE & AI-SBOM auditing with zero Python execution ([repo](https://github.com/redpeak-software/weightlock-go) · [DEV.to launch post & benchmarks](https://dev.to/redpeaksoftware/scanning-multi-gb-safetensors-gguf-pytorch-pickle-models-at-604-mbs-in-pure-go-zero-python-16lc)).
 
 **Can you still verify the model you shipped if its upstream disappears?**
 
@@ -149,12 +152,13 @@ Auditing agent skills or MCP servers alongside your model artifacts?
 
 ## Related Tools & Skills
 
+- **Pure-Go High-Speed Scanner (`604 MB/s`, zero Python):** [`redpeak-software/weightlock-go` v1.0.0](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0) ([source](https://github.com/redpeak-software/weightlock-go) · [DEV.to launch post](https://dev.to/redpeaksoftware/scanning-multi-gb-safetensors-gguf-pytorch-pickle-models-at-604-mbs-in-pure-go-zero-python-16lc)) — `.safetensors`, `.gguf`, and PyTorch pickle RCE & AI-SBOM static binary
 - **Red Peak Open-Source Actions Suite:**
   - [canarycell-action](https://github.com/redpeak-software/canarycell-action) — Pre-install security gate for `SKILL.md` files and MCP servers
   - [tracekeel-action](https://github.com/redpeak-software/tracekeel-action) — Forensic flight recorder and CI gate for AI coding-agent transcripts
   - [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action)) — Live GitHub Marketplace Action for Snowflake & BigQuery SQL/dbt cost checks
 - **Agent Skills CLI:** `npx skills add redpeak-software/skills`
-- **IDE Extensions (Open VSX):** [CanaryCell MCP & Skill Security Linter](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter) · [QueryTroll SQL Cost Linter](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter)
+- **IDE Extensions (VS Code Marketplace & Open VSX):** [CanaryCell MCP & Skill Security Linter](https://marketplace.visualstudio.com/items?itemName=redpeak-software.canarycell-mcp-security-linter) ([Open VSX](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)) · [QueryTroll SQL Cost Linter](https://marketplace.visualstudio.com/items?itemName=redpeak-software.querytroll-sql-cost-linter) ([Open VSX](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter))
 - **Paid Offline Developer & Ops Tools (itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`9` instant-download tools, `$15–$39`)
 - **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
