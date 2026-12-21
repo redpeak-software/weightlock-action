@@ -152,20 +152,22 @@ Auditing agent skills or MCP servers alongside your model artifacts?
 
 ## Related Tools & Skills
 
+- **Free Browser MCP & `SKILL.md` Security Scanner (Zero Upload):** [redpeaksoftware.com/mcp-audit](https://redpeaksoftware.com/mcp-audit) (`connect-src 'none'`, `LeaderboardCoup` `SKL-001`–`SKL-004`)
 - **Pure-Go High-Speed Scanner (`604 MB/s`, zero Python):** [`redpeak-software/weightlock-go` v1.0.0](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0) ([source](https://github.com/redpeak-software/weightlock-go) · [DEV.to launch post](https://dev.to/redpeaksoftware/scanning-multi-gb-safetensors-gguf-pytorch-pickle-models-at-604-mbs-in-pure-go-zero-python-16lc)) — `.safetensors`, `.gguf`, and PyTorch pickle RCE & AI-SBOM static binary
 - **Red Peak Open-Source Actions Suite:**
-  - [canarycell-action](https://github.com/redpeak-software/canarycell-action) — Pre-install security gate for `SKILL.md` files and MCP servers
+  - [canarycell-action (`v1.1.0`)](https://github.com/redpeak-software/canarycell-action) — Pre-install security gate & `canarycell scan-skills` (`LeaderboardCoup` guard) for `SKILL.md` files and MCP servers
   - [tracekeel-action](https://github.com/redpeak-software/tracekeel-action) — Forensic flight recorder and CI gate for AI coding-agent transcripts
   - [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action)) — Live GitHub Marketplace Action for Snowflake & BigQuery SQL/dbt cost checks
 - **Agent Skills CLI:** `npx skills add redpeak-software/skills`
-- **IDE Extensions (VS Code Marketplace & Open VSX):** [CanaryCell MCP & Skill Security Linter](https://marketplace.visualstudio.com/items?itemName=redpeak-software.canarycell-mcp-security-linter) ([Open VSX](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)) · [QueryTroll SQL Cost Linter](https://marketplace.visualstudio.com/items?itemName=redpeak-software.querytroll-sql-cost-linter) ([Open VSX](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter))
+- **IDE Extensions (VS Code Marketplace & Open VSX):** [CanaryCell MCP & Skill Security Linter](https://marketplace.visualstudio.com/items?itemName=redpeak-software.canarycell-mcp-security-linter) ([Open VSX `v1.1.0`](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)) · [QueryTroll SQL Cost Linter](https://marketplace.visualstudio.com/items?itemName=redpeak-software.querytroll-sql-cost-linter) ([Open VSX](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter))
 - **Paid Offline Developer & Ops Tools (itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`9` instant-download tools, `$15–$39`)
 - **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
 ## Live Paid Tools & Team Options
 
-Offline verification and receipts stay free under MIT. Direct studio SaaS subscriptions (see [TIERS.md](TIERS.md)) remain closed, while live paid tools are available today:
+Offline verification and receipts stay free under MIT. WeightLock enterprise team tiers (see [TIERS.md](TIERS.md)) remain closed, while live paid products are available today:
 
+- **QueryTroll Founding Team — LIVE NOW (`$199/mo` / `$1,990/yr` via Paddle):** [querytroll.com/pricing](https://querytroll.com/pricing) — Automated PR merge blocking and monthly USD budget enforcement for Snowflake, BigQuery & dbt
 - **Hosted MCP & Skill Security Audits ($0.10/audit on Apify Store):** [apify.com/redpeaksoftware/redpeak-mcp-security-auditor](https://apify.com/redpeaksoftware/redpeak-mcp-security-auditor)
 - **9 Offline Developer & Ops Tools ($15–$39 one-time on itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/)
 
